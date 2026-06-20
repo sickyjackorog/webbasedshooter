@@ -1,0 +1,6 @@
+{
+  "name": "Source Engine Movement & Gunplay Studio",
+  "description": "An interactive environment featuring custom-crafted, production-ready Valve Source SDK C++ code scripts and playable physics simulators for CS2 acceleration/recoil and Titanfall movement.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

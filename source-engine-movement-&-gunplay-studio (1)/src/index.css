@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Helvetica Neue", Arial, sans-serif;
+  --color-brand-red: #ff4b2b;
+  --color-brand-dark: #050505;
+}
+
+body {
+  background-color: #050505;
+  color: #ffffff;
+  font-family: var(--font-display);
+}
+
+/* Custom background radial highlight gradient matching Editorial Mockup */
+.editorial-grid-overlay {
+  background: radial-gradient(circle at 75% 25%, rgba(255, 75, 43, 0.12) 0%, transparent 60%);
+}
+
+.text-stroke-title {
+  -webkit-text-stroke: 1px rgba(255, 255, 255, 0.15);
+  color: transparent;
+}
